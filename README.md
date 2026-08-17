@@ -1,137 +1,113 @@
-#  Hey, I'm Mathys H.
-
-Developer from France 🇫🇷  
-Born January 2009  
-Currently studying IT (BAC Pro CIEL)
-
-I enjoy building systems, exploring how networks work, and creating tools that automate or simplify technical tasks.
+<!-- Header -->
+<h1 align="center">Hi there, I'm StarlightShade15 👋</h1>
+<p align="center">
+  <b>17-Year-Old Developer | Cybersecurity Enthusiast | Backend Engineer</b>
+</p>
+<p align="center">
+  <i>Passionate about building secure, scalable systems and exploring the intersections of networking and security.</i>
+</p>
 
 ---
 
-##  Tech Stack
+<!-- Typing Animation - Optional but adds flair -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Developer;Cybersecurity+Researcher;Open+Source+Contributor;Network+Security+Enthusiast&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22">
+</p>
 
-### Skill Levels
+---
 
-- Beginner
-- Beginner → Intermediate
-- Intermediate
-- Intermediate → Advanced
-- Advanced
+## 🚀 About Me
+
+- 🔭 I’m currently working on **network scanning tools and proxy services**
+- 🌱 I’m learning **Advanced Network Security, Web App Penetration Testing & Rust**
+- 👯 I’m looking to collaborate on **open-source security tools and backend projects**
+- 💬 Ask me about **Python, Flask, Networking, or Cybersecurity**
+- ⚡ Fun fact: I built my first network scanner at 15!
+
+---
+
+## 🛠️ Tech Stack
 
 ### Languages
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-| Language | Level | Focus |
-|----------|---------|---------|
-| Python | Intermediate → Advanced | automation, networking, backend development, APIs, tooling |
-| JavaScript | Beginner → Intermediate | frontend development, web interfaces, browser scripting |
-| C | Intermediate | systems programming, networking, low-level software development |
+### Frameworks & Libraries
+![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
----
-
-### Frameworks & Tools
-
-| Tool | Level | Usage |
-|------|---------|---------|
-| Flask | Intermediate → Advanced | web applications, APIs, backend services |
-| Git / GitHub | Intermediate | version control, collaboration, project management |
-| Linux | Intermediate | scripting, networking, development environments |
-
----
-
-### Technologies
-
-| Technology | Level | Usage |
-|------------|---------|---------|
-| TCP/IP Networking | Intermediate → Advanced | socket programming, protocol analysis, client/server applications |
-| Socket Programming | Intermediate → Advanced | TCP/UDP applications, network tooling |
-| HTTP Protocol | Intermediate → Advanced | proxies, web servers, request handling |
-| REST APIs | Intermediate | backend integration and web services |
+### Tools & Platforms
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/-Nmap-0E83CD?style=flat-square&logo=nmap&logoColor=white)
 
 ---
 
-##  Interests
+## 📊 GitHub Stats
 
-- Networking (TCP/IP, HTTP, proxies)
-- Cybersecurity fundamentals (systems behavior, traffic analysis, tooling)
-- Backend development
-- Automation & scripting
-- Reverse engineering concepts (learning stage)
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=StarlightShade15&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=StarlightShade15&layout=compact&theme=tokyonight&langs_count=8"/>
+</div>
 
----
-
-##  Cybersecurity Focus
-
-I explore how systems communicate and how data flows through networks by building:
-
-- Network scanners
-- Proxy tools
-- Socket-based applications
-- Experimental security-related projects
-
-I focus on understanding systems behavior and building safe, controlled learning tools.
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=StarlightShade15&theme=tokyonight" alt="GitHub Streak"/>
+</div>
 
 ---
 
-##  Featured Projects
+## 🏆 Featured Projects
 
-###  Network Scanner
+### 🔒 [IP & Port Scanner](https://github.com/StarlightShade15/IP-port-s-scanner)
+A powerful network reconnaissance tool built in Python that scans for open ports and active hosts on a network. Features include:
+- Multi-threaded scanning for speed
+- Service detection and banner grabbing
+- Export results to JSON/CSV
 
-A Python tool to scan local networks and detect active hosts and open ports.
+### 🛡️ [Better Request](https://github.com/StarlightShade15/better_request)
+A robust Python library that enhances HTTP request handling with:
+- Automatic retry logic with exponential backoff
+- Built-in rate limiting
+- Comprehensive error handling and logging
 
-###  HTTP Proxy Server
+### 🌐 [Flask Proxy](https://github.com/StarlightShade15/flask-proxy-python)
+A lightweight HTTP/HTTPS proxy server built with Flask that supports:
+- Request/response modification
+- Traffic logging for debugging
+- Configurable routing rules
 
-A lightweight proxy built with Flask and sockets to understand HTTP traffic flow and request handling.
-
-###  Python Utility Modules
-
-Custom-built networking, automation, and utility libraries designed to simplify repetitive development tasks.
-
-###  Discord Bot System
-
-A multi-feature bot handling commands, automation, user interaction, and custom backend logic.
-
----
-
-##  Goals
-
-- Build clean, production-style software projects
-- Improve backend architecture skills
-- Strengthen cybersecurity understanding (defensive and systems level)
-- Develop freelance-ready web applications
-- Learn to design scalable tools and APIs
+### 📝 [Byte-Level Tokenizer](https://github.com/StarlightShade15/ByteLevelTokenizer)
+A byte-pair encoding tokenizer for NLP applications, optimized for:
+- Memory efficiency
+- Fast tokenization
+- Custom vocabulary building
 
 ---
 
-##  Current Direction
+## 📈 Activity Graph
 
-I'm focused on becoming a developer capable of building both:
-
-- Practical web applications
-- System-level tools and automation
-
-with a strong understanding of how networks and software interact.
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=StarlightShade15&theme=tokyo-night" alt="GitHub Activity Graph"/>
+</div>
 
 ---
 
-## 📊 GitHub Stats 📊 
+## 🎯 Current Goals
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=StarlightShade15&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=StarlightShade15&layout=compact)
-
----
-
-## Other 
-
-For any project inquiries ( discord tools, backends, and other );
-please contact me in the **Contact** category !
-I am most likely to respond on discord and by email
-
-## Contact
-
-- GitHub: https://github.com/StarlightShade15
-- Email: mathys.herbomez@protonmail.com
-- Discord: starlightshade
-- Linkedin: https://linkedin.com/in/mathys-herbomez-118362417
-
----
+```python
+goals = {
+    "learning": ["Rust", "Web App Penetration Testing", "Kubernetes"],
+    "projects": ["Advanced Network Security Tool", "Custom Firewall"],
+    "certifications": ["CompTIA Security+", "CEH"],
+    "contributions": ["Open Source Security Projects"]
+}
