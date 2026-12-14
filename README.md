@@ -55,8 +55,7 @@ Memory-efficient byte-pair encoding tokenizer for NLP applications with fast cus
 
 ## Goals
 
-- Learn: Rust (deepen), Web App Penetration Testing, Kubernetes
-- Build: Advanced network security tool, custom firewall
+- Learn: Rust (deepen), Web App Penetration Testing
 - Certify: CompTIA Security+, CEH
 - Contribute: to open-source security projects
 
